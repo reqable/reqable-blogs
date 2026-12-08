@@ -17,7 +17,7 @@ Requirements:
 - You must have the source code modification permission of the target debugging app.
 - This solution is valid for Android native apps, but not for apps developed with Flutter.
 
-If you do not meet the above conditions, you should skip this article and check [the solution for root devices](https://reqable.com/en-US/docs/getting-started/installation/#android).
+If you do not meet the above conditions, you should skip this article and check [the solution for root devices](https://reqable.com/docs/getting-started/installation/#android).
 :::
 
 ### Install the CA certificate to the user store

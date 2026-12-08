@@ -17,7 +17,7 @@ hide_table_of_contents: false
 - 要求具备目标调试App的源码修改权限。
 - 本方案对Android原生App有效，对Flutter开发的App无效。
 
-如果不符合上面的条件，应跳过本篇文章，查看[Root设备的解决方案](https://reqable.com/en-US/docs/getting-started/installation/#android)。
+如果不符合上面的条件，应跳过本篇文章，查看[Root设备的解决方案](https://reqable.com/zh-CN/docs/getting-started/installation/#android)。
 :::
 
 ### 安装CA证书到用户目录
