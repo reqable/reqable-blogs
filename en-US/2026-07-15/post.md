@@ -1,7 +1,9 @@
 ---
 title: Automated API Debugging with Reqable + AI Agent
 authors: reqable
-tags: [Reqable Tutorial]
+tags:
+  - label: Reqable Tutorial
+    permalink: reqable-tutorial
 hide_table_of_contents: false
 ---
 

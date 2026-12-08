@@ -1,7 +1,9 @@
 ---
 title: Reqable + AI Agent自动化抓包测试
 authors: reqable
-tags: [Reqable教程]
+tags:
+  - label: Reqable教程
+    permalink: reqable-tutorial
 hide_table_of_contents: false
 ---
 

@@ -1,7 +1,9 @@
 ---
 title: 什么是JSON Path？看这一篇就够了！
 authors: reqable
-tags: [Reqable教程]
+tags:
+  - label: Reqable教程
+    permalink: reqable-tutorial
 hide_table_of_contents: false
 ---
 

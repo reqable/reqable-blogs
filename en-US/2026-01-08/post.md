@@ -1,7 +1,9 @@
 ---
 title: What Is JSON Path? This Guide Is All You Need!
 authors: reqable
-tags: [Reqable Tutorial]
+tags:
+  - label: Reqable Tutorial
+    permalink: reqable-tutorial
 hide_table_of_contents: false
 ---
 

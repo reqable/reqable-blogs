@@ -1,7 +1,9 @@
 ---
 title: 如何对Flutter应用抓包调试
 authors: reqable
-tags: [Reqable教程]
+tags:
+  - label: Reqable指南
+    permalink: reqable-guide
 hide_table_of_contents: false
 ---
 

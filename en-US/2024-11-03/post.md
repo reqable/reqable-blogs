@@ -1,7 +1,9 @@
 ---
 title: How to intercept traffic on non-rooted Android devices
 authors: reqable
-tags: [Reqable Guide]
+tags:
+  - label: Reqable Guide
+    permalink: reqable-guide
 hide_table_of_contents: false
 ---
 

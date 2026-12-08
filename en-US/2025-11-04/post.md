@@ -1,7 +1,9 @@
 ---
 title: Introducing the Reqable 3.0 Update
 authors: reqable
-tags: [Reqable Updates]
+tags:
+  - label: Reqable Updates
+    permalink: reqable-updates
 hide_table_of_contents: false
 ---
 

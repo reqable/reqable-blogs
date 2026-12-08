@@ -1,7 +1,9 @@
 ---
 title: Reqable 3.0版本更新介绍
 authors: reqable
-tags: [Reqable更新]
+tags:
+  - label: Reqable更新
+    permalink: reqable-updates
 hide_table_of_contents: false
 ---
 
